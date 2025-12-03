@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Html con css interno</title>
+
+    <style>
+        h2 { color: rgba(21, 128, 0, 0.523); }                
+        .caja { background: rgb(113, 129, 29); }       
+        #unico { color: rgba(0, 255, 106, 0.756); }              
+        a[href] { text-decoration: underline;} 
+        div p { color: rgba(187, 255, 0, 0.4); }                
+    </style>
+</head>
+<body>
+
+    <h2>Selector de etiqueta</h2>
+
+    <div class="caja">Selector de clase</div>
+
+    <p id="unico">Selector de id</p>
+
+    <a href="#">Selector de atributo</a>
+
+    <div>
+        <p>Selector </p>
+    </div>
+</body>
+</html>
