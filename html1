@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Html con css inline</title>
+</head>
+<body>
+
+    <h1 style="color: blue;">Selector de etiqueta</h1>
+
+    <p class="rojo" style="color:red;">Selector de clase</p>
+
+    <p id="especial" style="font-size:20px;">Selector de ID</p>
+
+    <input type="text" placeholder="Atributo" style="border:2px solid green;">
+
+    <div>
+        <p style="background: yellow;">Selector descendente</p>
+    </div>
+
+</body>
+</html>

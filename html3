@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Html con css externo</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <h3>Selector de etiqueta</h3>
+
+    <p class="info">Selector de clase</p>
+
+    <p id="destacado">Selector de ID</p>
+
+    <input type="password" placeholder="Atributo">
+
+    <ul>
+        <li>Primer hijo</li>
+        <li>Segundo hijo</li>
+    </ul>
+
+</body>
+</html>

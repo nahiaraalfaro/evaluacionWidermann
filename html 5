@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Html con css interno</title>
+
+    <style>
+        h4 { color: #0099cc; }             
+        .parrafo { color: darkgreen; }     
+        #nota { font-weight: bold; }     
+        img[alt] { border: 3px solid blue;}
+        p::first-letter {                 
+            font-size: 30px;
+            color: red;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h4>Selector de etiqueta</h4>
+
+    <p class="parrafo">Selector de clase y pseudo elemento</p>
+
+    <p id="nota">Selector de ID</p>
+
+    <img src="#" alt="imagen">
+
+</body>
+</html>
